@@ -15,7 +15,7 @@ Classificação de imagens de ressonância de plásmons de superfície (SPR) par
 | Área | Tecnologias e conhecimentos |
 | --- | --- |
 | Inteligência artificial | Python, TensorFlow/Keras, scikit-learn, OpenCV, NumPy, Jupyter |
-| Desenvolvimento web | Python/Flask, HTML, CSS, JavaScript, SQL |
+| Desenvolvimento web | Python/Flask, HTML, CSS, SQL |
 | Educação em tecnologia | Lógica de programação, desenvolvimento de sistemas e bancos de dados |
 
 ---
